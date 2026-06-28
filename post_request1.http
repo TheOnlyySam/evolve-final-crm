@@ -1,0 +1,8 @@
+{
+  "jsonrpc": "2.0",
+  "params": {
+    "db": "evolve3",
+    "login": "evolvegeneralmail@gmail.com",
+    "password": "AAaa11!!"
+  }
+}
